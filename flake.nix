@@ -120,6 +120,7 @@
         unity6 = ./shells/unity6.nix;
         android = ./shells/android.nix;
         cpp = ./shells/cpp.nix;
+        dotnet = ./shells/dotnet.nix;
         esp32 = ./shells/esp32.nix;
         node = ./shells/node.nix;
       };
